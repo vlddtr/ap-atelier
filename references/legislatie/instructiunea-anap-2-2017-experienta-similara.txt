@@ -1,0 +1,785 @@
+INSTRUCȚIUNEA ANAP nr. 2 din 19 aprilie 2017 (M. Of. nr. 300/27.04.2017) — text din PDF-ul publicat de ANAP (anap.gov.ro), diacritice normalizate. Sursă oficială: legislatie.just.ro/Public/DetaliiDocument/188614
+
+1 
+ 
+INSTRUCȚIUNE  Nr. 2/2017 din 19 aprilie 2017 
+emisă în aplicarea prevederilor art. 178 și art. 179 lit. a) și b) din Legea nr. 98/2016 privind 
+achizițiile publice, cu completările ulterioare, respectiv a prevederilor art. 191 și art. 192 lit. a) și 
+b) din Legea nr. 99/2016 privind achizițiile sectoriale 
+ 
+EMITENT: MINISTERUL FINANȚELOR PUBLICE 
+                   AGENȚIA NAȚIONALĂ PENTRU ACHIZIȚII PUBLICE   
+ 
+PUBLICATE ÎN: MONITORUL OFICIAL  NR. 300 din 27 aprilie 2017 
+ 
+    Având în vedere: 
+    - prevederile art. 2 alin. (2), art. 178 și art. 179 lit. a) și b) din Legea nr. 98/2016 privind 
+achizițiile publice, cu completările ulterioare; 
+    - prevederile art. 2 alin. (2), art. 191 și art. 192 lit. a) și b) din Legea nr. 99/2016 privind 
+achizițiile sectoriale; 
+    - prevederile art. 29 - 31 din Hotărârea Guvernului nr. 395/2016 pentru aprobarea Normelor 
+metodologice de aplicare a prevederilor referitoare la atribuirea contractului de achiziție 
+publică/acordului-cadru din Legea nr. 98/2016 privind achizițiile publice, cu modificările și 
+completările ulterioare; 
+    - prevederile art. 35 - 37 din Hotărârea Guvernului nr. 394/2016 pentru aprobarea Normelor 
+metodologice de aplicare a prevederilor referitoare la atribuirea contractului sectorial/acordului-
+cadru din Legea nr. 99/2016 privind achizițiile sectoriale, cu modificările și completările 
+ulterioare; 
+    - necesitatea emiterii de îndrumări privind modalitatea de formulare și de evaluare a cerințelor 
+privind experiența similară de către autoritățile/entitățile contractante și modalitatea de îndeplinire 
+a acestor cerințe de către operatorii economici; 
+    - necesitatea unei abordări unitare de către principalii actori implicați în situațiile în care devine 
+incidentă aplicarea prevederilor legale mai sus menționate și necesitatea emiterii unei îndrumări 
+cu privire la modalitatea de formulare a cerințelor de calificare ce vizează capacitatea tehnică și/sau 
+profesională privind experiența similară; 
+    - interpretarea dată de către Curtea de Justiție a Uniunii Europene (CJUE) principiului 
+proporționalității din dreptul comunitar, respectiv "impunerea ca actele instituțiilor să nu 
+depășească limitele a ceea ce este adecvat și necesar în scopul realizării obiectivelor urmărite, 
+înțelegându-se că, în măsura în care este posibilă o alegere între mai multe măsuri adecvate, trebuie 
+să se recurgă la cea mai puțin constrângătoare, iar inconveniențele cauzate nu trebuie să fie 
+disproporționate în raport cu scopurile urmărite" (Hotărârea Curții din 5 mai 1998, National 
+Farmers' Union și alții, C 157/96, Rec., p. I 2211, pct. 60, citat în pct. 57 din Hotărârea Tribunalului 
+din 10 decembrie 2009, Cauza T-195/08, Antwerspe Bouwwerken NV), 
+    în temeiul prevederilor art. 4 alin. (3) din Ordonanța de urgență a Guvernului nr. 13/2015 privind 
+înființarea, organizarea și funcționarea Agenției Naționale pentru Achiziții Publice, aprobată prin 
+Legea nr. 244/2015, cu completările ulterioare, 
+ 
+președintele Agenției Naționale pentru Achiziții Publice emite următoarea instrucțiune: 
+ 
+    CAPITOLUL I 
+    Dispoziții generale 
+
+2 
+ 
+ 
+    ART. 1 
+    Autoritatea/Entitatea contractantă are dreptul de a solicita, atât prin anunțul de participare/de 
+participare simplificat, cât și prin documentația de atribuire, ca operatorul economic care participă 
+la procedura de atribuire a contractului de achiziție publică/de achiziție sectorială/acordului-cadru 
+să facă dovada capacității sale tehnice și profesionale referitoare la experiența în implementarea 
+unui/unor contract/contracte similar/similare atât ca tip și complexitate, cât și din punctul de vedere 
+al rezultatului/funcționalității urmărite prin scopul contractului de achiziție publică/de achiziție 
+sectorială/acordului-cadru ce se atribuie prin respectiva procedură. 
+    ART. 2 
+    (1) Autoritatea/Entitatea contractantă stabilește cerințele minime de calificare și selecție 
+precizate la art. 1, în corelare cu principiul proporționalității, cu scopul de a obține o confirmare 
+că operatorii economici care demonstrează îndeplinirea respectivelor cerințe au capacitatea și 
+experiența necesară pentru a gestiona și duce la bun sfârșit, în condițiile de performanță impuse 
+prin caietul de sarcini, contractul de achiziție publică/de achiziție sectorială/acordului-cadru ce 
+urmează a fi atribuit. 
+    (2) La stabilirea cerințelor minime de calificare și selecție, autoritățile/entitățile contractante vor 
+ține cont de aspecte precum: complexitatea, volumul, durata, valoarea și natura contractului de 
+achiziție publică/de achiziție sectorială/acordului-cadru care urmează a fi încheiat, fără a se impune 
+îndeplinirea unor condiții ce nu prezintă relevanță sau sunt disproporționate în raport cu scopul 
+menționat la alin. (1). 
+    ART. 3 
+    (1) Atunci când stabilește cerințele minime de calificare și selecție referitoare la experiența în 
+implementarea/realizarea 
+unui/unor 
+contract/contracte 
+sau 
+unor 
+activități 
+similare, 
+autoritatea/entitatea contractantă trebuie să ofere repere suficiente operatorilor economici 
+interesați să participe la procedura de atribuire, pentru ca aceștia să poată determina nivelul de 
+complexitate asociat cerinței în cauză, prin corelare cu modul în care este descrisă, prin rezultatele 
+așteptate prevăzute de caietul de sarcini, complexitatea contractului de achiziție publică/de 
+achiziție sectorială/acordului-cadru ce urmează a fi atribuit, precum și modul în care poate fi 
+demonstrată îndeplinirea respectivelor cerințe. 
+    (2) În sensul alin. (1), autoritatea/entitatea contractantă: 
+    a) va preciza ce înțelege prin produse/servicii/lucrări similare cu cele care fac obiectul viitorului 
+contract de achiziție publică/de achiziție sectorială/acordului-cadru, făcându-se trimitere la 
+informații ce privesc domeniul/tipologia în care se încadrează acestea și/sau corelându-se cu 
+scopul la care sunt utilizate; 
+    b) va stabili plafonul valoric/cantitativ și numărul de contracte prin care se poate atinge acest 
+plafon. 
+    (3) Nivelul impus în sensul alin. (2) lit. b) nu poate fi mai mare decât: 
+    a) valoarea estimată a contractului de achiziție publică/de achiziție sectorială/acordului-cadru 
+ce urmează să fie atribuit, în situația în care se utilizează un reper valoric asociat cerinței; 
+    b) cantitatea de produse/servicii/lucrări ce vor fi furnizate/prestate/executate în baza contractului 
+de achiziție publică/de achiziție sectorială/acordului-cadru care urmează să fie atribuit, în situația 
+în care cerința este formulată în termeni cantitativi sau prin raportare la anumiți indicatori. 
+    (4) Prin excepție de la cele prevăzute la alin. (3), nivelul impus cerinței privind experiența 
+similară poate depăși plafoanele menționate la lit. b) în situația în care demonstrarea capacității 
+tehnice și organizatorice a candidatului/ofertantului presupune, prin prisma obiectului contractului 
+
+3 
+ 
+de achiziție publică/de achiziție sectorială/acordului-cadru ce urmează a fi atribuit, realizarea de 
+către respectivul operator economic candidat/ofertant a unui număr mai mare de exerciții aferente 
+îndeplinirii unor activități/acțiuni similare, din punctul de vedere a complexității, cu contractul în 
+cauză. Prin noțiunea de exercițiu se înțelege derularea tuturor activităților aferente întregului 
+proces necesar pentru obținerea rezultatului final, respectiv îndeplinirea indicatorilor de 
+performanță ce descriu obiectivul urmărit. 
+ 
+    NOTĂ: 
+    În cazul în care se dorește atribuirea unui contract având ca obiect realizarea unor 
+obiective/activități cum ar fi, fără a se limita la: 
+    - construcții ce includ o componentă de proces tehnologic semnificativă din punctul de vedere 
+al funcționalității respectivei construcții, de tipul stațiilor de epurare a apei uzate, centralelor de 
+producere a energiei electrice și altele asemenea; 
+    - elaborarea unei/unor analize de impact/cost-beneficiu cu privire la implementarea unei politici 
+publice/realizarea unei investiții, 
+    - management de proiect, contabilitate sau audit financiar, prezintă relevanță, pentru 
+demonstrarea capacității de a realiza viitorul contract, ducerea la îndeplinire a unui număr de cel 
+puțin două asemenea exerciții, similare ca anvergură/complexitate. 
+    În scopul înțelegerii anvergurii rezultatului ce trebuie îndeplinit, corelarea se face cu 
+dimensiunea, complexitatea și/sau tipologia în care se încadrează construcția în cauză, obiectul 
+analizei, respectiv operațiunile cărora li se adresează activitățile exemplificate mai sus. 
+    Exemplu bună practică: Obiectul contractului de lucrări, ce include inclusiv proiectarea acestora 
+- "Realizarea unei stații de epurare cu o capacitate aferentă unei populații echivalente (PE) de 
+30.000 locuitori". 
+    Mod de formulare cerință de calificare referitoare la experiența similară: 
+    "Ofertantul trebuie să furnizeze dovada finalizării execuției a 2 stații de epurare a apei uzate cu 
+o capacitate de minimum 10.000 PE fiecare, în cadrul unor contracte de tip proiectare și execuție." 
+    În scopul înțelegerii complexității obiectivului de investiții se vor considera similare stațiile de 
+epurare cu o capacitate între 10.000 PE și 50.000 PE. 
+    (5) Autoritatea/Entitatea contractantă nu poate solicita îndeplinirea cerinței privind experiența 
+similară prin impunerea atât a unui nivel valoric, cât și a unui nivel cantitativ, în situația în care 
+prin aceste niveluri se urmărește același lucru, respectiv descrierea, dintr-o singură perspectivă, a 
+complexității respectivelor cerințe, raportat la obiectul contractului de achiziție publică/de achiziție 
+sectorială/acordului-cadru ce urmează a fi atribuit. 
+    Exemplu de practică defectuoasă: Utilizarea următoarei formulări pentru exprimarea cerinței de 
+calificare referitoare la experiența în implementarea unor contracte/activități similare: 
+"Prezentarea unui contract de lucrări în valoare de minimum «X» lei la nivelul căruia să se fi 
+realizat minimum «Y» km/m2/tone/etc." 
+    Exemplul de bună practică nr. 1: Experiență similară formulată într-o procedură de atribuire 
+având ca obiect contract de: "Construcție centru de afaceri în municipiul X" - valoare estimată 
+lucrări construcție - 35.000.000 lei, fără TVA. 
+    Se vor prezenta informații aferente principalelor lucrări executate în ultimii 5 ani din care să 
+reiasă că au fost executate lucrări similare în valoare cumulată de minimum 35.000.000 lei, fără 
+TVA, la nivelul a minimum un contract - maximum a 3 contracte. 
+
+4 
+ 
+    Experiența similară trebuie să privească lucrări de construcții civile cel puțin din categoria de 
+importanță C, în conformitate cu prevederile Hotărârii Guvernului nr. 766/1997 pentru aprobarea 
+unor regulamente privind calitatea în construcții, cu modificările și completările ulterioare. 
+    Pentru înțelegerea cerinței, prin construcții din categoria de importanță C se va înțelege: 
+"Construcții cu funcții obișnuite, a căror neîndeplinire nu implică riscuri majore pentru societate 
+și natură (cum ar fi clădiri de locuințe cu mai mult de două niveluri, construcții industriale și 
+agrozootehnice; construcții social-culturale care nu intră în categoriile de importanță A și B), sau 
+construcții cu caracteristici și funcțiuni obișnuite, dar cu valori de patrimoniu (cum ar fi clădiri de 
+cult, muzee de importanță locală)". 
+    Exemplul de bună practică nr. 2: Într-o procedură de licitație deschisă derulată în vederea 
+atribuirii unui contract de lucrări având ca obiect "Construcție drum expres între localitățile A și 
+B, în lungime de 20 km, inclusiv lucrări de artă", cu o valoare estimată de 100.000.000 lei, cerința 
+de calificare referitoare la experiența similară va fi considerată îndeplinită dacă ofertantul va face 
+dovada că: 
+    - a realizat în ultimii 5 ani, în cadrul a maximum 3 contracte, lucrări în domeniul infrastructurii 
+de transport rutier sau al unei infrastructuri similare din punctul de vedere al complexității și/sau 
+utilității, în valoare de cel puțin 100.000.000 lei; și 
+    - a realizat în ultimii 5 ani un viaduct rutier sau de transport feroviar de cel puțin 100 m lungime 
+în cadrul unuia dintre aceste contracte. 
+    NOTĂ: 
+    În scopul înțelegerii exemplului se consideră că următoarele premise descriu contextul în care 
+se încadrează speța: 
+    - printre lucrările de artă ce fac obiectul viitorului contract se include un viaduct cu o lungime 
+de 200 m; 
+    - prin lucrări în domeniul infrastructurii de transport rutier sau al unei infrastructuri similare din 
+punctul 
+de 
+vedere 
+al 
+complexității 
+și/sau 
+utilității 
+se 
+înțelege 
+lucrări 
+de 
+construcție/modernizare/reparații capitale aferente unor drumuri care se încadrează cel puțin în 
+clasa III de complexitate conform normativului în domeniu (unde clasa I include nivelul de 
+complexitate cel mai ridicat, respectiv autostrăzi). În clasa III de complexitate se încadrează: 
+drumuri expres și drumuri naționale europene, drumuri naționale principale, drumuri naționale 
+secundare, drumuri județene cu două benzi de circulație. 
+    (6) În cazul unui acord-cadru, nivelul minim impus al experienței similare se va raporta, ca 
+regulă generală, cel mult la valoarea celui mai mare contract subsecvent dintre cele care urmează 
+să fie atribuite pe durata acordului-cadru, aspectele prevăzute la alin. (4) aplicându-se după caz. 
+    (7) În sensul prevederilor alin. (3) lit. a), stabilirea nivelului minim impus al experienței similare 
+se va face prin raportare la valoarea estimată fără valoarea opțiunilor suplimentare, dacă sunt 
+aplicabile prevederile art. 104 alin. (8) și art. 221 alin. (1) lit. a) din Legea nr. 98/2016 privind 
+achizițiile publice, cu completările ulterioare, și/sau art. 165 alin. (1) din Hotărârea Guvernului nr. 
+395/2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la 
+atribuirea contractului de achiziție publică/acordului-cadru din Legea nr. 98/2016 privind 
+achizițiile publice, cu modificările și completările ulterioare, respectiv art. 117 alin. (3) și art. 236 
+din Legea nr. 99/2016 privind achizițiile sectoriale și/sau art. 160 din Hotărârea Guvernului nr. 
+394/2016 pentru aprobarea Normelor metodologice de aplicare a prevederilor referitoare la 
+atribuirea contractului sectorial/acordului-cadru din Legea nr. 99/2016 privind achizițiile 
+sectoriale, cu modificările și completările ulterioare. 
+
+5 
+ 
+    (8) Dacă procedura de atribuire este împărțită pe loturi, plafonul ce poate fi stabilit pentru cerința 
+de calificare referitoare la experiența similară se va raporta la valoarea estimată sau cantitățile ce 
+fac obiectul lotului pentru care se solicită experiența similară, indiferent dacă lotul se atribuie prin 
+semnarea unui contract de achiziție publică/achiziție sectorială sau unui acord-cadru, în acest ultim 
+caz prevalând prevederile alin. (6). 
+    (9) Nu se poate impune operatorilor economici care depun oferte pe mai multe loturi să 
+îndeplinească un nivel al experienței similare provenit din cumularea cerințelor aferente fiecărui 
+lot, în situația în care respectivele cerințe au fost formulate în același fel și în corelație cu aceleași 
+repere. 
+    NOTĂ: 
+    În situația în care, într-o procedură de atribuire organizată pe loturi, un candidat/ofertant 
+participă la mai multe dintre acestea, cerința de calificare referitoare la experiența similară va fi 
+considerată îndeplinită pentru toate loturile la care a depus candidatură/ofertă dacă se respectă 
+următoarele condiții cumulative: 
+    - îndeplinește cerințele de calificare referitoare la experiența similară formulate în documentația 
+de atribuire, pentru lotul la care această cerință a avut plafonul valoric sau cantitativ, după caz, cel 
+mai mare; și 
+    - cerințele de calificare referitoare la experiența similară, aferente loturilor respective, au fost 
+formulate în același fel și în corelație cu aceleași repere. 
+    ART. 4 
+    Pentru o evaluare unitară a modului de îndeplinire a cerinței privind plafonul valoric, asociat 
+cerinței referitoare la experiența similară, autoritatea/entitatea contractantă va menționa în cadrul 
+documentației de atribuire cursul de referință care va fi avut în vedere pentru calculul echivalenței 
+pentru contractele a căror valoare este exprimată în altă valută decât în lei. 
+    Exemplu: Cursul mediu anual în lei/valută comunicat de Banca Națională a României/Banca 
+Centrală Europeană pentru fiecare an în parte (Pentru o evaluare unitară autoritatea/entitatea 
+contractantă va alege o singură instituție pentru referință.) 
+    ART. 5 
+    (1) Nu se poate solicita demonstrarea experienței similare prin furnizarea de produse/prestarea 
+de servicii/execuția de lucrări identice cu cele care fac obiectul contractului de achiziție publică/de 
+achiziție sectorială/acordului-cadru care urmează a se atribui, pentru a nu se restrânge competiția, 
+fiind necesar să fie permise și cele similare sau superioare din punctul de vedere al complexității 
+și/sau scopului. 
+    (2) Autoritatea/Entitatea contractantă va explicita similaritatea obiectului contractului într-o 
+manieră care să reflecte categoriile/tipurile de produse/servicii/lucrări de o complexitate 
+comparabilă cu cele care fac obiectul contractului de achiziție publică/de achiziție 
+sectorială/acordului-cadru ce urmează să fie atribuit, utilizând o descriere generală, raportată la 
+sectorul/domeniul în care se încadrează acesta. Se vor evita formulările de tipul "ofertantul a 
+executat/prestat lucrări/servicii similare celor prevăzute în contract ....." sau "a furnizat produse 
+care se încadrează în categoria/clasa CPV XXXXX". 
+    Exemplul nr. 1: Contract având ca obiect - Servicii de verificare și evaluare a cererilor de 
+finanțare pentru programul operațional X aferent implementării fondurilor europene 
+nerambursabile; CPV utilizat 79419000-4 - Servicii de consultanță în domeniul evaluării. 
+    Practică defectuoasă: Formulare restrictivă a cerinței "prezentați experiență în activități de 
+verificare și evaluare cereri de finanțare." 
+
+6 
+ 
+    Bună practică: Demonstrați că ați mai prestat activități de consultanță/asistență tehnică în 
+domeniul accesării finanțărilor nerambursabile sau similare acestora, cum ar fi: asistență tehnică 
+în evaluarea proiectelor/cererilor de finanțare; asistență tehnică în elaborarea ghidului 
+solicitantului pentru programele aferente implementării fondurilor europene nerambursabile; 
+asistență tehnică privind elaborarea cererilor de finanțare; asistență tehnică în evaluarea cererilor 
+de rambursare și altele asemenea. 
+    Exemplul nr. 2: Contract având ca obiect - lucrări de amenajare parcare auto pe orizontală 
+    Practică defectuoasă prin formulare restrictivă a cerinței: prezentați experiență în execuția de 
+lucrări de amenajare parcări auto, respectiv lucrări de terasamente, suprastructură, marcaje și 
+indicatoare pentru parcări, precum și amenajare pentru scurgerea apelor. 
+    Bună practică: demonstrați experiență în activități având ca obiect amenajarea teritoriului sau 
+lucrări de geniu civil, cum ar fi lucrări de construire și/sau de modernizare și/sau de reabilitare de 
+drumuri și/sau de străzi, sau lucrări pentru realizarea de parcări similare din punctul de vedere al 
+complexității cu cea care face obiectul achiziției. 
+    (3) Experiența similară nu trebuie să fie solicitată și pentru activități secundare/accesorii, 
+indiferent de ponderea valorică a acestora în obiectul contractului de achiziție publică/de achiziție 
+sectorială/acordului-cadru ce urmează a fi atribuit, în condițiile în care acestea nu afectează 
+indicatorii de performanță/nivelul calitativ ce caracterizează obiectul principal sau scopul 
+respectivului contract. 
+    NOTĂ: 
+    Un caz particular îl reprezintă situația în care o activitate are o pondere valorică redusă în 
+valoarea totală a contractului de achiziție publică/de achiziție sectorială/acordului-cadru, dar 
+influențează performanța asociată rezultatului acestuia prin faptul că stabilește soluția tehnică ce 
+conduce la îndeplinirea indicatorilor de calitate și performanță, îl reprezintă proiectarea lucrărilor 
+ce urmează a fi executate într-un contract de lucrări care include proiectarea și execuția acestora. 
+    În acest caz, autoritatea/entitatea contractată formulează la nivelul fișei de date cerința 
+referitoare la experiența similară prin raportare la rezultatul ce trebuie obținut la finalizarea 
+contractului ce urmează a fi atribuit, respectiv solicitându-se demonstrarea finalizării execuției în 
+ultimii 5 ani a unei construcții similare în cadrul unui contract de lucrări de aceeași natură (ce a 
+inclus proiectarea și execuția lucrărilor), rezultând astfel că operatorul economic în cauză a avut 
+capacitatea de a gestiona construcția unui obiectiv de investiții similar pentru care a fost 
+răspunzător de îndeplinirea indicatorilor de performanță și calitate. 
+    Se vor avea în vedere raționamentul descris la art. 14 alin. (2) - (3), exemplul aferent art. 3 alin. 
+(4), precum și faptul că, în contextul de mai sus, nu prezintă relevanță că activitatea de proiectare 
+a fost realizată în ultimii 3 ani, importantă fiind îndeplinirea indicatorilor de performanță asociați 
+obiectivului de investiții, aspect ce nu poate fi demonstrat decât după punerea în operă a 
+respectivului proiect tehnic. În consecință, cerința de calificare se formulează astfel încât să nu 
+urmărească separat activitățile de proiectare, respectiv realizare a construcției, întrucât nu prezintă 
+relevanță, în acest context, elaborarea unui proiect tehnic care nu a fost implementat, ci 
+demonstrarea că toate aceste activități au fost integrate într-un rezultat final, și anume construcția 
+în sine, funcțională la parametrii stabiliți ca referință. 
+    Exemplu de practică defectuoasă: solicitarea demonstrării unei experiențe similare în realizarea 
+de construcții de drumuri sau realizarea de spații verzi în contextul unei proceduri pentru atribuirea 
+unui contract având ca obiect "Construcție bloc de locuințe cu 8 etaje", motivat de faptul că în 
+caietul de sarcini sunt incluse și sistematizarea verticală, sub forma aleilor de acces, precum și 
+realizarea unor spații verzi. În exemplul prezentat, aleile sau spațiile verzi sunt necesare, dar nu 
+
+7 
+ 
+reprezintă obiectul contractului de achiziție publică/de achiziție sectorială/acordului-cadru ce 
+urmează a fi atribuit și nu influențează indicatorii de performanță asociați acestuia, fiind doar parte 
+a caracteristicilor constructive și funcționale. 
+    ART. 6 
+    (1) Autoritatea/Entitatea contractantă are următoarele variante de formulare a cerinței legate de 
+numărul minim (un contract)/maxim de contracte, în relația cu un anumit nivel minim stabilit 
+pentru experiența similară, excepția menționată la art. 3 alin. (4) fiind aplicabilă după caz: 
+    a) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror valoare a fost de 
+minimum "X" lei (valoare ce nu depășește, ca regulă generală, valoarea estimată a contractului de 
+achiziție publică/de achiziție sectorială/acordului-cadru ce urmează a fi atribuit) la nivelul unui 
+contract; 
+    b) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror valoare cumulată a fost 
+de minimum "X" lei (valoare ce nu depășește, ca regulă generală, valoarea estimată a contractului 
+de achiziție publică/de achiziție sectorială/acordului-cadru ce urmează a fi atribuit) la nivelul a 
+maximum "X" contracte (număr stabilit de către autoritatea/entitatea contractantă); 
+    c) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror valoare cumulată a fost 
+de minimum "X" lei (valoare ce nu depășește, ca regulă generală, valoarea estimată a contractului 
+de achiziție publică/de achiziție sectorială/acordului-cadru ce urmează a fi atribuit) la nivelul unui 
+număr de contracte lăsat la latitudinea operatorilor economici; 
+    d) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror cantitate a fost de 
+minimum "X" buc./km/mp etc. (cantitate ce nu depășește, ca regulă generală, cantitatea de 
+produse/servicii/lucrări ce urmează a fi furnizate/prestate/executate prin contractul de achiziție 
+publică/de achiziție sectorială/acordului-cadru ce va fi atribuit) la nivelul unui contract; 
+    e) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror cantitate cumulată a 
+fost de minimum "X" buc./km/mp etc. (cantitate ce nu depășește, ca regulă generală, cantitatea de 
+produse/servicii/lucrări ce urmează a fi furnizate/prestate/executate prin contractul de achiziție 
+publică/de achiziție sectorială/acordului-cadru ce va fi atribuit) la nivelul a maximum "X" 
+contracte (număr stabilit de către autoritatea/entitatea contractantă); 
+    f) furnizarea de produse/prestarea de servicii/execuția de lucrări a căror cantitate cumulată a fost 
+de minimum "X" buc./km/mp etc. (cantitate ce nu depășește, ca regulă generală, cantitatea de 
+produse/servicii/lucrări ce urmează a fi furnizate/prestate/executate prin contractul de achiziție 
+publică/de achiziție sectorială/acordului-cadru ce va fi atribuit) la nivelul unui număr de contracte 
+lăsat la latitudinea operatorilor economici. 
+    (2) Prin excepție de la alin. (1), în cazul aplicării procedurii simplificate prevăzute la art. 113 
+din Legea nr. 98/2016, cu completările ulterioare, respectiv art. 126 din Legea nr. 99/2016, 
+autoritatea/entitatea contractantă va formula cerința de calificare referitoare la experiența similară 
+numai în variantele menționate la alin. (1) lit. b), c), e) sau f), având în vedere că în cazul acestui 
+tip de procedură de atribuire se poate invoca susținerea unei terțe părți pentru îndeplinirea 
+plafonului aferent criteriului referitor la experiența similară doar pentru maximum 50% din nivelul 
+acestuia. 
+    Exemplul de bună practică nr. 1 pentru formularea cerinței de calificare referitoare la experiența 
+similară, utilizându-se caracteristici cantitative pentru contracte de servicii (în cazul contractelor 
+în care există o relație directă între volumul resurselor necesare - date de intrare aferente 
+implementării contractului și rezultatul ce urmează a fi obținut - date de ieșire): 
+    Într-o procedură de atribuire a unui contract având ca obiect prestarea de "Servicii de curățenie 
+în interiorul clădirii cu destinație birouri - suprafață de curățat 10.000 mp" ofertantul trebuie să 
+
+8 
+ 
+facă dovada că a realizat în ultimii 3 ani, în cadrul a maximum 3 contracte, servicii de curățenie 
+similare din punctul de vedere al complexității și/sau utilității, pentru o suprafață de cel puțin 6.000 
+mp, aferentă unor clădiri cu utilizare similară din punctul de vedere al activității desfășurate în 
+clădirea respectivă. 
+    NOTĂ: 
+    La formularea cerinței în acest fel s-au avut în vedere potențialele situații în care se prezintă la 
+procedura de atribuire operatorii economici care au îndeplinit, de exemplu, contracte de curățenie 
+interioară pentru spitale, caz în care cerința de calificare trebuie considerată îndeplinită deoarece 
+serviciile de curățenie asociate activității într-un asemenea context (unități sanitare/laboratoare 
+etc.) sunt mult mai complexe decât cele de curățenie aferente unei clădiri de birouri. 
+    Exemplul de bună practică nr. 2 pentru formularea cerinței de calificare referitoare la experiența 
+similară, utilizându-se caracteristici cantitative, pentru contracte de lucrări: 
+    Într-o procedură de atribuire a unui contract având ca obiect execuție lucrări de izolare termică 
+blocuri de locuințe pentru o arie utilă de 50.000 mp, ofertantul trebuie să facă dovada că a realizat 
+în ultimii 5 ani, în cadrul a maximum 3 contracte, fie lucrări de reabilitare termică/izolare termică, 
+în suprafață cumulată de minimum 30.000 mp, fie lucrări pentru partea de arhitectură aferentă unor 
+clădiri civile cu o suprafață construită desfășurată cumulată de cel puțin 30% (0,30*50.000 mp = 
+15.000 mp) din aria utilă menționată mai sus. 
+    În acest sens se vor prezenta în cadrul DUAE informații referitoare la principalele lucrări 
+executate, făcându-se trimitere la certificate/documente/recomandări/procese-verbale de recepție 
+datate, semnate și parafate de către beneficiar (o autoritate contractantă sau un beneficiar privat) 
+prin care se confirmă execuția de lucrări similare pentru suprafața solicitată (pentru contractele de 
+lucrări similare prezentate în vederea îndeplinirii cerinței privind experiența similară), din care să 
+rezulte beneficiarul contractului; tipul lucrărilor executate; perioada în care s-a realizat contractul; 
+suprafața - aria utilă (mp) pe care s-au executat lucrările similare. 
+    NOTĂ: 
+    În formularea cerinței în acest fel s-au avut în vedere potențialele situații în care se prezintă la 
+procedura de atribuire operatorii economici care au îndeplinit, de exemplu, contracte de construcții 
+clădiri civile noi sau reabilitări/consolidări ale acestora, contracte ce au inclus, pe lângă partea de 
+lucrări de arhitectură (fațadele clădirilor - similare cu lucrările de reabilitare/izolarea termică), 
+toate tipurile de activități aferente (cum ar fi lucrările la partea de structură a clădirilor). În această 
+situație cerința de calificare trebuie considerată îndeplinită deoarece asemenea lucrări, ce au 
+presupus realizarea tuturor activităților aferente (partea de arhitectură fiind numai una dintre 
+acestea), sunt de o complexitate superioară celor de reabilitare termică/izolare termică. Nivelul 
+asociat cerinței formulate în corelație cu lucrările de arhitectură realizate în cadrul unor contracte 
+de construcții clădiri civile noi sau reabilitări/consolidări ale acestora a fost stabilit tot prin 
+aplicarea principiului proporționalității, pornind de la logica faptului că un operator economic ce 
+a realizat lucrări de acest tip ar îndeplini cu dificultate, numai din lucrări de arhitectură, o suprafață 
+egală cu cea aferentă cerinței de calificare ce a fost formulată cu trimitere directă la lucrări de 
+reabilitare termică/izolare termică. Prin urmare, s-a aplicat un coeficient de ponderare de 30% la 
+suprafața construită desfășurată cumulată a clădirilor pe care le-a construit, apreciindu-se astfel că 
+se demonstrează și capacitatea tehnică și organizatorică necesare pentru gestionarea unei suprafețe 
+superioare în care să fie realizate lucrări mai puțin complexe (cele de reabilitare/izolare termică, 
+similare cu partea de lucrări de arhitectură - fațadele clădirilor). 
+    Exemplul de bună practică nr. 3 pentru formularea cerinței de calificare referitoare la experiența 
+similară, utilizându-se caracteristici cantitative, pentru contracte de furnizare: Într-o procedură 
+
+9 
+ 
+având ca obiect atribuirea unui contract pentru furnizarea de microscoape pentru Spitalul "X", 
+ofertantul trebuie să facă dovada că a mai furnizat în ultimii 3 ani echipamente de cercetare 
+medicală sau cercetare de laborator, avându-se în vedere și situația în care se prezintă la procedura 
+de atribuire operatori economici care au îndeplinit contracte de furnizare a unor echipamente din 
+același domeniu/sector, fără a fi comercializat neapărat același echipament cu cel ce urmează să 
+fie achiziționat. 
+    (3) În vederea posibilității de formulare a cerinței privind demonstrarea experienței similare 
+conform alin. (1) lit. a), autoritatea/entitatea contractantă va prezenta, în strategia de contractare, 
+constrângerea autorității privind îndeplinirea nivelului valoric impus doar la nivelul unui singur 
+contract, având în vedere că această condiție poate fi limitativă în cazul operatorilor economici 
+care pot îndeplini nivelul minim impus prin însumarea valorilor sau cantităților, după caz, ale 
+produselor/serviciilor/lucrărilor furnizate/prestate/executate la nivelul a două sau mai multe 
+contracte. 
+    Exemplu: serviciile de proiectare aferente unor obiective de investiții cu grad ridicat de 
+complexitate, cum ar fi: centre de date, spitale, clădiri multifuncționale etc. 
+    (4) În cazul în care nu există o justificare în acest sens, autoritatea/entitatea contractantă va 
+permite demonstrarea îndeplinirii nivelului minim valoric impus prin prezentarea de 
+informații/documente care atestă furnizarea/prestarea/execuția de produse/servicii/lucrări similare 
+în valoare/cantitate cumulată de minim "X" lei, realizate în cadrul a cel mult "X" contracte, după 
+caz, cu respectarea principiului proporționalității. 
+    ART. 7 
+    (1) Atunci când impune cerințe minime de calificare referitoare la experiența similară, 
+autoritatea/entitatea contractantă trebuie să fie în măsură să motiveze aceste cerințe, precum și 
+necesitatea solicitării acestora în raport cu natura și anvergura contractului de achiziție publică/de 
+achiziție sectorială/acordului-cadru ce urmează a fi atribuit, în cadrul strategiei de contractare. Prin 
+intermediul acesteia vor fi prezentate argumentele pentru care un operator economic ce nu 
+îndeplinește nivelul de complexitate asociat cerinței de către autoritatea/entitatea contractantă sau 
+nu îl poate atinge prin numărul de contracte impus nu ar avea capabilitățile necesare pentru a duce 
+la bun sfârșit contractul ce urmează a fi atribuit. 
+    (2) Încadrarea în situațiile excepționale prevăzute la art. 3 alin. (4), în care este posibil ca 
+valoarea/cantitatea produselor/serviciilor/lucrărilor furnizate/prestate/executate la nivelul a mai 
+multe contracte să depășească valoarea estimată/cantitatea contractului de achiziție publică/de 
+achiziție sectorială/acordului-cadru ce urmează a fi atribuit, se argumentează la nivelul strategiei 
+de contractare pe baza specificului și particularităților acestuia. 
+ 
+    CAPITOLUL II 
+    Formularea cerințelor privind experiența similară în cazul contractelor de achiziții de 
+produse 
+ 
+    ART. 8 
+    (1) Este considerată restrictivă formularea de către autoritatea/entitatea contractantă a cerinței 
+minime privind experiența similară prin solicitarea prezentării unui/unor contract(e) similar(e) de 
+furnizare semnat(e)/încheiat(e)/început(e) strict în ultimii 3 ani, din considerentul că există 
+posibilitatea ca un operator economic să fi semnat/încheiat/început un astfel de contract în urmă 
+cu mai mult de 3 ani, dar să poată prezenta experiența similară realizată în perioada solicitată. 
+
+10 
+ 
+    (2) Solicitarea unei cerințe minime de calificare și selecție referitoare la prezentarea unui 
+contract de achiziție publică de produse similare finalizat în ultimii 3 ani devine restrictivă din 
+considerentul că există posibilitatea ca un operator economic să deruleze un astfel de contract și 
+să furnizeze asemenea produse fără să fi finalizat contractul, în așa fel încât efectele contractului 
+să se răsfrângă asupra perioadei solicitate. Respectivul ofertant poate invoca pentru dovedirea 
+experienței similare partea de contract executată până la momentul solicitării, cu condiția ca 
+produsele prezentate să fie recepționate. 
+    (3) Cerința de calificare trebuie să se refere la produsele livrate și, dacă este cazul, instalate de 
+către un operator economic la un beneficiar, solicitându-se dovedirea faptului că au fost 
+recepționate în cadrul perioadei de 3 ani calculată conform art. 13. 
+    (4) Nu se consideră restrictiv atunci când o autoritate/entitate contractantă impune, în scopul 
+asigurării unui nivel corespunzător al concurenței, o cerință de calificare cu privire la prezentarea 
+unor dovezi privind furnizarea de produse similare într-o perioadă mai mare de 3 ani, în situații 
+cum ar fi cea în care la nivelul pieței de profil relevante se înregistrează o cerere mică pentru 
+asemenea produse și/sau aceasta apare la intervale mari de timp datorită nivelului ridicat de 
+tehnologizare și/sau specializare, faptului că acestea se încadrează într-un segment de nișă sau au 
+un ciclu lung de fabricație. 
+    (5) În situația prevăzută la alin. (4), autoritatea/entitatea contractantă are obligația de a prezenta 
+aceste argumente la nivelul strategiei de contractare. 
+ 
+    CAPITOLUL III 
+    Formularea cerințelor privind experiența similară în cazul contractelor de servicii 
+ 
+    ART. 9 
+    (1) Este considerată restrictivă formularea de către autoritatea/entitatea contractantă a cerinței 
+minime privind experiența similară prin solicitarea prezentării unui/unor contract(e) similar(e) de 
+servicii semnat(e)/încheiat(e)/început(e) strict în ultimii 3 ani, din considerentul că există 
+posibilitatea ca un operator economic să fi semnat/încheiat/început un astfel de contract în urmă 
+cu mai mult de 3 ani, dar să poată prezenta experiența similară realizată în perioada solicitată. 
+    (2) Solicitarea unei cerințe minime de calificare și selecție referitoare la prezentarea unui 
+contract similar de prestare servicii, finalizat în ultimii 3 ani, devine restrictivă din considerentul 
+că există posibilitatea ca un operator economic să deruleze un astfel de contract și să presteze 
+asemenea servicii fără să fi finalizat contractul, în așa fel încât efectele contractului să se răsfrângă 
+asupra perioadei solicitate, respectivul ofertant putând invoca, pentru dovedirea experienței 
+similare, partea de contract prestată până la momentul solicitării, cu condiția ca serviciile 
+prezentate să fie duse la bun sfârșit. 
+    (3) Cerința de calificare se va formula făcându-se referire la activități/servicii duse la bun sfârșit 
+în cadrul perioadei de 3 ani calculată conform art. 13, prin această sintagmă înțelegându-se: 
+    a) servicii recepționate parțial, cu condiția ca specificul contractului/activităților ce reprezintă 
+experiență similară să permită elaborarea unui livrabil care să poată fi utilizat de beneficiar ca 
+rezultat independent; 
+    b) servicii recepționate la sfârșitul prestării; sfârșitul prestării nu presupune expirarea perioadei 
+de garanție, respectiv a perioadei de notificare a defectelor în cadrul contractelor de tip FIDIC. 
+    (4) Nu se consideră restrictiv atunci când o autoritate/entitate contractantă impune, în scopul 
+asigurării unui nivel corespunzător al concurenței, o cerință de calificare cu privire la prezentarea 
+unor dovezi privind prestarea de servicii similare într-o perioadă mai mare de 3 ani, în situația în 
+
+11 
+ 
+care la nivelul pieței de profil relevante se înregistrează o cerere mică pentru asemenea servicii 
+și/sau aceasta apare la intervale mari de timp datorită nivelului ridicat al competențelor necesare 
+pentru prestarea serviciilor în cauză și/sau specificitatea acestora, faptului că acestea se încadrează 
+într-un segment de nișă sau implică perioada lungă de timp pentru obținerea rezultatelor prestării 
+serviciilor. 
+    Exemplu: 
+    - Studii de fezabilitate ce cuprind activitatea de elaborare a analizei cost-beneficiu pentru 
+proiecte de complexitate ridicată ce privesc infrastructura rutieră/cale ferată, apă și apă uzată, 
+gestionarea deșeurilor etc. 
+    - Servicii de realizare a unor studii/analize de complexitate ridicată ce privesc realizarea și 
+implementarea unor documente strategice cum ar fi Master planul general de transport sau alte 
+strategii de dezvoltare la nivel macroeconomic. 
+    (5) În situația prevăzută la alin. (4), autoritatea/entitatea contractantă are obligația de a prezenta 
+aceste argumente la nivelul strategiei de contractare. 
+ 
+    CAPITOLUL IV 
+    Formularea cerințelor privind experiența similară în cazul contractelor de lucrări 
+ 
+    ART. 10 
+    Documentele-suport solicitate de autoritatea/entitatea contractantă în vederea demonstrării 
+experienței similare de către ofertantul clasat pe primul loc ca urmare a aplicării criteriului de 
+atribuire ofertelor admisibile, respectiv candidații selectați ca urmare a aplicării criteriilor de 
+preselecție în cazul procedurilor cu mai multe etape, trebuie să fie relevante, putându-se solicita 
+procese-verbale de recepție întocmite în condițiile actelor normative care reglementează recepția 
+lucrărilor și, după caz, cel mult extrase din contract, fără a se solicita contractul integral. 
+    ART. 11 
+    (1) Este considerată restrictivă formularea de către autoritatea/entitatea contractantă a cerinței 
+minime privind experiența similară prin solicitarea prezentării unui/unor contract(e) similar(e) de 
+lucrări semnat(e)/încheiat(e)/început(e) strict în ultimii 5 ani, din considerentul că există 
+posibilitatea ca un operator economic să fi semnat/încheiat/început un astfel de contract în urmă 
+cu mai mult de 5 ani, dar să poată prezenta experiența similară realizată în perioada solicitată. 
+    (2) Solicitarea unei cerințe minime de calificare și selecție referitoare la prezentarea unui 
+contract similar de execuție lucrări finalizat în ultimii 5 ani devine restrictivă din considerentul că 
+există posibilitatea ca un operator economic să deruleze un astfel de contract și să execute 
+asemenea lucrări fără să fi finalizat contractul, în așa fel încât efectele contractului să se răsfrângă 
+asupra perioadei solicitate, respectivul ofertant putând invoca pentru dovedirea experienței 
+similare partea de contract executată până la momentul solicitării, cu condiția ca lucrările 
+prezentate să fie duse la bun sfârșit. 
+    (3) Cerința de calificare se va formula făcându-se referire la lucrări duse la bun sfârșit în cadrul 
+perioadei de 5 ani calculată conform art. 13, prin această sintagmă înțelegându-se: 
+    a) lucrări recepționate pe obiecte, care sunt însoțite de proces-verbal de recepție întocmit în 
+conformitate cu prevederile legale și tehnice din domeniul din care face parte obiectul contractului; 
+sau 
+    b) lucrări recepționate însoțite de proces-verbal la terminarea lucrărilor; sau 
+    c) lucrări recepționate însoțite de proces-verbal de recepție finală. 
+
+12 
+ 
+    (4) Nu se consideră restrictiv atunci când o autoritate/entitate contractantă impune, în scopul 
+asigurării unui nivel corespunzător al concurenței, o cerință de calificare cu privire la prezentarea 
+unor dovezi privind execuția de lucrări similare care să fie finalizate într-o perioadă mai mare de 
+5 ani, în situația în care la nivelul pieței de profil relevante se înregistrează o cerere mică pentru 
+asemenea lucrări și/sau aceasta apar la intervale mari de timp datorită specificul obiectului 
+contractului ce presupune o complexitate ridicată a procesului de implementare care necesită etape 
+succesive și, deci, timp îndelungat. 
+    Exemple: obiective de investiții aferente infrastructurii de transport transeuropean situate pe 
+rețeaua de transport (TEN-T) Centrală (Core) și Globală (Comprehensive), astfel cum este aceasta 
+definită de prevederile art. 9 alin. (1) și ale art. 38 din Regulamentul (UE) nr. 1.315/2013 al 
+Parlamentului European și al Consiliului din 11 decembrie 2013 privind orientările Uniunii pentru 
+dezvoltarea rețelei transeuropene de transport și de abrogare a Deciziei nr. 661/2010/UE, cum ar 
+fi, fără a se limita la: construcții de autostrăzi; infrastructură de cale ferată. 
+    (5) În situația prevăzută la alin. (4), autoritatea/entitatea contractantă are obligația de a prezenta 
+aceste argumente la nivelul strategiei de contractare. 
+ 
+    CAPITOLUL V 
+    Modalități de îndeplinire/demonstrare și evaluare a experienței similare 
+ 
+    ART. 12 
+    (1) Autoritatea/Entitatea contractantă menționează la nivelul fișei de date a achiziției faptul că 
+pentru îndeplinirea cerinței privind experiența similară se va prezenta, ca dovadă preliminară, 
+DUAE completat de ofertant/candidat, terț susținător și subcontractant, după caz, cu informații 
+relevante care să demonstreze realizarea plafoanelor valorice/cantitative impuse pentru cerința în 
+cauză. 
+    (2) Autoritatea/Entitatea contractantă menționează explicit în fișa de date a achiziției modul de 
+completare a DUAE, astfel încât să poată fi asigurată o abordare unitară a candidaților/ofertanților, 
+precum și pentru facilitarea activității comisiei de evaluare. 
+    NOTĂ: 
+    Se va indica în fișa de date a achiziției faptul că la nivelul DUAE trebuie precizate de către 
+candidați/ofertanți informații cum ar fi: numărul și data contractului invocat drept experiență 
+similară, beneficiarul acestuia și datele sale de contact, data și numărul documentului de recepție, 
+precum și ponderea și/sau activitățile pentru care a fost responsabil, împreună cu valoarea acestora, 
+fără TVA. 
+    În situația în care, în aplicarea prevederilor Regulamentului de punere în aplicare (UE) nr. 
+7/2016 al Comisiei, autoritățile/entitățile contractante consideră oportună solicitarea ca DUAE să 
+fie depus, ca dovadă a îndeplinirii/neîndeplinirii cerințelor de calificare impuse, cu asumarea într-
+un singur loc, la nivel general, a acestui aspect, va aduce precizări, în acest sens, la nivelul fișei de 
+date a achiziției, urmând a solicita prezentarea de documente-suport doar operatorilor economici 
+menționați la alin. (3). 
+    (3) Autoritatea/Entitatea contractantă precizează la nivelul fișei de date a achiziției faptul că 
+pentru contractele de achiziție publică/sectorială doar ofertantul clasat pe primul loc, după 
+aplicarea criteriului de atribuire ofertelor admisibile, face dovada îndeplinirii cerinței privind 
+experiența similară prin prezentarea documentelor justificative, cu excepția procedurilor 
+desfășurate în mai multe etape, situație în care documentele justificative sunt solicitate înainte de 
+transmiterea invitațiilor pentru etapa a doua către candidații selectați. 
+
+13 
+ 
+    (4) Autoritatea/Entitatea contractantă nu va îngrădi dreptul operatorilor economici de a 
+demonstra livrarea de produse/prestarea serviciilor prin orice tip de document emis sau 
+contrasemnat de o autoritate/entitate sau de clientul beneficiar privat, precum și dreptul de a 
+demonstra execuția de lucrări prin orice tip de certificat sau document de bună execuție. 
+    (5) Autoritatea/Entitatea contractantă are dreptul de a se adresa inclusiv beneficiarului final al 
+produselor/serviciilor/lucrărilor care fac obiectul contractului prezentat drept experiență similară, 
+pentru confirmarea celor prezentate de ofertant, o clauză în acest sens trebuind să fie introdusă în 
+documentația de atribuire, respectiv în fișa de date a achiziției. 
+    (6) Documentele prin care operatorii economici menționați la alin. (3) pot îndeplini cerința 
+privind experiența similară sunt următoarele, fără a se limita la, enumerarea nefiind cumulativă: 
+    - copii ale unor părți relevante ale contractelor pe care le-au îndeplinit; 
+    - certificate de predare-primire; 
+    - recomandări; 
+    - procese-verbale de recepție; 
+    - certificări de bună execuție; 
+    - certificate constatatoare. 
+    ART. 13 
+    (1) Numărul de ani aferenți experienței similare se calculează în oricare dintre următoarele 
+variante: 
+    a) prin raportare la data publicării anunțului de participare/de participare simplificat, în 
+condițiile în care, prin prevederile art. 12 din Legea nr. 98/2016, cu completările ulterioare, 
+respectiv art. 17 din Legea nr. 99/2016 este stabilit că valoarea estimată trebuie să fie valabilă la 
+momentul transmiterii spre publicare a anunțului de participare/de participare simplificat, iar 
+nivelul experienței similare se raportează la complexitatea contractului de achiziție publică/de 
+achiziție sectorială/acordului-cadru ce urmează să fie atribuit, dată de această valoare sau de 
+cantitățile aferente, care, prin înmulțire cu prețurile unitare aplicabile, relevă valoarea estimată a 
+achiziției, rezultând că nivelul cerințelor privind experiența similară trebuie să fie valabil la 
+momentul publicării în SEAP a anunțului de participare/de participare simplificat; sau 
+    b) prin raportare la data-limită de depunere a ofertelor stabilită de autoritatea/entitatea 
+contractantă în anunțul de participare/de participare simplificat, care este calculată prin aplicarea 
+prevederilor legale în vigoare referitoare la durata minimă ce trebuie stabilită între data inițierii 
+procedurii de atribuire și cea a depunerii ofertelor; sau 
+    c) prin raportare la oricare moment din întreaga durată disponibilă între cele două termene 
+menționate la lit. a) și b). 
+    (2) În cazul în care autoritatea/entitatea contractantă optează pentru calcularea termenului de 
+raportare a experienței similare în conformitate cu prevederile alin. (1) lit. b), dar este nevoită, 
+indiferent de motive, să procedeze la decalarea termenului-limită stabilit pentru depunerea 
+candidaturilor/ofertelor, publicând în acest sens o erată, limita inferioară a perioadei de 3/5 ani se 
+extinde cu perioada de timp aferentă decalării, urmând a fi considerată îndeplinită cerința pentru 
+toți operatorii care au prezentat dovada finalizării contractului de experiență similară în intervalul 
+de timp nou rezultat. 
+    NOTĂ: 
+    Decalarea termenului-limită stabilit pentru depunerea candidaturilor/ofertelor și stabilirea astfel 
+a unei noi date nu pot conduce în mod automat la respingerea unui candidat/ofertant pe motiv că 
+experiența lui similară este situată în afara perioadei de 3/5 ani raportate la noua dată-limită de 
+
+14 
+ 
+depunere a candidaturilor/ofertelor, atât timp cât acesta, la data inițial stabilită în anunțul de 
+participare/de participare simplificat, îndeplinea cerința astfel cum a fost aceasta solicitată. 
+    (3) În cazul contractelor de servicii/lucrări, comisia de evaluare are obligația ca, odată ce a fost 
+prezentat documentul care confirmă recepționarea respectivelor servicii/lucrări în perioada de 
+referință, să ia în calcul toată valoarea/cantitatea care face obiectul respectivului document, în 
+condițiile în care acestea sunt integrate într-un livrabil/obiect de construcție cu funcționalitate 
+independentă, fără a se elimina din calcul, în mod artificial, valori/cantități de servicii/lucrări 
+aferente lunilor/anilor ce nu se încadrează în intervalul de timp urmărit. 
+    ART. 14 
+    (1) În situația în care un operator economic nu poate îndeplini cerința referitoare la experiența 
+similară, acesta are posibilitatea de a se asocia cu un alt operator economic în vederea depunerii 
+unei oferte comune sau poate invoca susținerea unor terți, caz în care experiența similară se 
+demonstrează prin luarea în considerare a resurselor tuturor membrilor grupului. 
+    (2) În situația în care se solicită îndeplinirea cerinței prin prezentarea unui singur contract, 
+conform prevederilor art. 6 alin. (1) lit. a), cerința va fi îndeplinită în situația în care asocierea 
+respectivă, care participă la procedură, a îndeplinit un asemenea contract. 
+    Exemplu: Dacă autoritatea/entitatea contractantă a solicitat, în cuprinsul documentației de 
+atribuire, prezentarea unui singur contract în valoare de minimum 1.000.000 lei, iar asocierea 
+formată din operatorii economici A și B prezintă, ca experiență similară, un contract în valoare de 
+1.100.000 lei, realizat în comun de respectivii operatori economici A și B, acest lucru conduce la 
+îndeplinirea cerinței în discuție. 
+    (3) Cerința referitoare la experiența similară se consideră îndeplinită: 
+    a) în situația în care operatorul economic, ce prezintă respectiva experiență, a avut calitatea de 
+antreprenor general în contractul prezentat drept experiență similară, indiferent dacă acesta a avut 
+subcontractori, urmând a fi luată în calcul întreaga valoare a respectivului contract (deoarece 
+antreprenorul general a avut răspunderea ducerii la îndeplinire a contractului în cauză); 
+    b) în situația în care operatorul economic, ce prezintă respectiva experiență, a realizat 
+lucrări/activități în calitate de subcontractant în contractul prezentat drept experiență similară 
+pentru un antreprenor general, cu condiția ca respectivele lucrări/activități să fie confirmate de 
+antreprenorul general, iar beneficiarul final a atestat faptul că respectivul operator economic a avut 
+calitatea de subcontractor. 
+    NOTA Nr. 1: 
+    În situația în care participă la procedura de atribuire o asociere formată din 2 operatori 
+economici, ce prezintă fiecare același contract pentru îndeplinirea cerinței referitoare la experiența 
+similară, în cadrul acesteia unul fiind antreprenor general, iar celălalt subcontractant, se va lua în 
+calcul valoarea lucrărilor/activităților contractului în cauză prezentat de antreprenorul general, 
+pentru a nu dubla suma și a crea un avantaj nejustificat ofertantului în cauză. 
+    NOTA Nr. 2: 
+    În situația în care un operator economic participă la procedura de atribuire singur sau în asociere 
+cu alt (alți) operator(i) economic(i) și prezintă pentru îndeplinirea cerinței de calificare un contract 
+ce a fost realizat într-o asociere (alta decât cea în care participă acum), vor fi avute în vedere de 
+către comisia de evaluare următoarele repere în luarea deciziei cu privire la admisibilitatea în raport 
+cu experiența similară: 
+    A. În cazul în care cerința privind experiența similară este stabilită în corelație cu un plafon 
+valoric (valoare monetară): 
+
+15 
+ 
+    A.1. Dacă membrii asocierii care au derulat contractul prezentat ca referință erau responsabili, 
+fiecare, pentru anumite activități/lucrări, atunci întreaga valoare a activității respective va fi 
+considerată ca fiind atribuită acelui membru care a avut-o în responsabilitate. 
+    Exemplu: Operatorul economic A a fost asociat cu operatorul economic B într-un contract de 
+construcție de autostrăzi de 100.000.000 lei, în care operatorul economic A a fost responsabil 
+pentru construcția unui viaduct, în valoare de 30.000.000 lei, și operatorul economic B pentru 
+restul. Astfel, contractul respectiv va fi considerat ca referință în îndeplinirea cerinței de calificare 
+privind experiența similară după cum urmează: - pentru operatorul economic A: viaduct autostradă 
+în valoare de 30.000.000 lei; 
+    - pentru operatorul economic B: construcție de autostradă în valoare de 70.000.000 lei. 
+    A.2. Dacă membrii asocierii care au derulat contractul prezentat ca referință erau responsabili 
+pentru ansamblul contractului, punând resursele lor în comun, atunci se va considera că fiecare 
+membru al asocierii a executat un contract având valoarea aferentă procentului său de participare 
+în asocierea respectivă. 
+    Exemplu: Operatorul economic A a fost asociat cu operatorul economic B într-un contract de 
+construcție de autostrăzi de 100.000.000 lei, fără ca fiecare în parte să fie responsabil strict cu 
+îndeplinirea unei/unor anumite/anumitor activități ce poate/pot fi individualizată/individualizate, 
+fiecare fiind realizată în comun de către cei 2 asociați prin cumularea resurselor acestora. 
+Procentele de asociere au fost: operatorul economic A - 55% și operatorul economic B - 45%. 
+Astfel, contractul respectiv va fi considerat ca referință în îndeplinirea cerinței de calificare privind 
+experiența similară după cum urmează: 
+    - pentru operatorul economic A: construcție de autostradă în valoare de 55.000.000 lei; 
+    - pentru operatorul economic B: construcție de autostradă în valoare de 45.000.000 lei. 
+    B. În cazul în care cerința privind experiența similară este stabilită în corelație cu un plafon 
+cantitativ: 
+    B.1. Dacă membrii asocierii care au derulat contractul prezentat ca referință erau responsabili, 
+fiecare în parte, pentru anumite activități/lucrări, așa cum rezultă din acordul de asociere dintre 
+aceștia sau orice alt document echivalent, atunci întreaga cantitate aferentă activității respective va 
+fi considerată ca fiind atribuită acelui membru care a avut-o în responsabilitate. 
+    Exemplu: Operatorul economic A a fost asociat cu operatorul economic B într-un contract de 
+construcție de stație de epurare a apelor uzate, cu o capacitate de 50.000 PE (persoane echivalent). 
+Operatorul economic A era responsabil pentru realizarea lucrărilor civile, iar operatorul economic 
+B pentru implementarea procesului tehnologic. 
+    Operatorul economic C a fost asociat cu operatorul economic D într-un contract de construcție 
+de stație de epurare a apelor uzate, cu o capacitate de 50.000 PE (persoane echivalent). Operatorul 
+economic C a fost responsabil pentru realizarea lucrărilor civile, iar operatorul economic D pentru 
+implementarea procesului tehnologic. 
+    În situația în care, la procedura de atribuire, operatorul economic A vine în asociere cu 
+operatorul economic D, activitățile realizate de acești 2 operatori economici, în cadrul celor două 
+contracte distincte, în care au fost implicați fiecare în parte, vor fi recunoscute, raportat la această 
+asociere, ca echivalente cu realizarea unui singur contract întreg. Această logică nu se aplică în 
+situația în care, la procedura de atribuire, operatorul economic A vine în asociere cu operatorul 
+economic C. 
+    B.2. Dacă membrii asocierii care a derulat contractul prezentat ca referință erau responsabili 
+pentru ansamblul contractului fără ca fiecare în parte să fie responsabil strict cu îndeplinirea 
+unei/unor anumite/anumitor activități ce poate/pot fi individualizată/individualizate, fiecare fiind 
+
+16 
+ 
+realizată în comun de către asociați prin cumularea resurselor acestora, așa cum rezultă din acordul 
+de asociere dintre aceștia sau orice alt document echivalent, atunci se va considera că fiecare 
+membru al asocierii, cu un procent egal sau mai mare de 40% din asocierea respectivă, a executat 
+întregul contract. Contractul nu va fi considerat ca relevant pentru membrii asocierii care au fiecare 
+un procent mai mic de 40% din asocierea respectivă. 
+    Exemplu: Operatorii economici A și B au fost asociați într-un contract de proiectare a unui pod 
+de 500 de metri, ce este prezentat pentru îndeplinirea cerinței de calificare referitoare la experiența 
+similară. Cei 2 asociați au realizat contractul în comun, fără ca vreunul să fie responsabil de vreo 
+activitate anume în parte. Din acordul de asociere rezultă că asociere era după cum urmează: 
+operatorul economic A - 57% și operatorul economic B - 43%. Astfel, contractul respectiv va fi 
+considerat ca referință în îndeplinirea cerinței de calificare privind experiența similară după cum 
+urmează: în situația în care cerința de calificare se referă la proiectarea unui pod de o lungime de 
+peste "x" metri: - pentru operatorul economic A: proiectarea unui pod de 500 de metri; - pentru 
+operatorul economic B: proiectarea unui pod de 500 de metri. 
+    NOTĂ: 
+    În situația în care participă la procedura de atribuire o asociere formată din 2 operatori economici 
+care prezintă fiecare, pentru îndeplinirea cerinței referitoare la experiența similară, același contract, 
+realizat în conformitate cu cele prezentate în cazul B.2, se va lua în calcul o singură dată cantitatea 
+de lucrări/activități aferentă contractului respectiv (pentru a nu dubla suma și a crea un avantaj 
+nejustificat ofertantului în cauză). 
+ 
+    CAPITOLUL VI 
+    Dispoziții finale 
+ 
+    ART. 15 
+    Exemplele și notele care se regăsesc precizate în prezenta instrucțiune nu au un caracter limitativ 
+în practica în domeniu, logica ce a stat la baza formulării acestor exemple, așa cum rezultă din 
+explicațiile asociate, prevalând în fața exemplului propriu-zis. 
+    ART. 16 
+    Prezenta instrucțiune se publică în Monitorul Oficial al României, Partea I. 
+ 
+Președintele Agenției Naționale pentru Achiziții Publice, 
+Bogdan Pușcaș 
+ 
+București, 19 aprilie 2017. 
+Nr. 2. 
+ 
+--------------- 
